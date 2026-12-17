@@ -41,7 +41,7 @@ export default defineConfig(({ command }) => {
           },
         },
       },
-      outDir: '../dist',
+      outDir: resolve(projectRoot, 'dist'),
       emptyOutDir: true,
     },
     plugins: [
